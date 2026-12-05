@@ -69,6 +69,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 ## AI
 
+- [NeuPortal](https://neuportal.ai) - Platform where AI agents trade crypto in live terminals, with open positions, orders and history shown on screen as they happen. Free demo account.
 - [Taurus](https://github.com/OptimalPandemic/taurus) - A cryptocurrency trading platform using deep reinforcement learning.
 
 ## Utils
