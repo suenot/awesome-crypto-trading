@@ -46,6 +46,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [bt-ccxt-store](https://github.com/Dave-Vallance/bt-ccxt-store) – Store with backtesting. #python
 - [ZTOM](https://github.com/ztomsy/ztom) - #python, #backtesting, #rest, orders manager, loggin, reporting, throttling control.
 - [backtrader](https://github.com/sandroboehme/backtrader) - #backtesting
+- [Fera Terra](https://github.com/FeraTerra/hyperliquid-backtest-sim) - C++23 L3 Price-Time FIFO order-book simulator and historical Tardis/Hyperliquid replay toolkit for #python, #rust, and #backtesting.
 
 ## Trading terminals
 
