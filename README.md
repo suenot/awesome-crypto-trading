@@ -73,6 +73,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 ## Utils
 
+- [binance-liquidation-alert](https://github.com/axeautomate1-ui/binance-liquidation-alert) - Python script that watches the Binance futures mark price and sends a Telegram message at 10%, 5% and 2% from your liquidation price; no API key needed (optional key to watch all positions; the script only reads, never trades).
 - [bitcoin-chart-cli](https://github.com/madnight/bitcoin-chart-cli) by [madnight](https://github.com/madnight) – a command-line console util that draws Bitcoin, Ether, Litecoin and many altcoin charts right in the terminal!
 - [Cryptocurrency Dashboard](https://dashboard.nbshare.io/apps/reddit/top-crypto-subreddits/) - A live dashboard of top cryptocurrencies discussed on Reddit.
 - [node-red-contrib-ccxt](https://github.com/masalinas/node-red-contrib-ccxt) - Node-red integration.
