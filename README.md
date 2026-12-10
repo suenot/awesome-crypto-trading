@@ -33,6 +33,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [Python-crypto-Bot](https://github.com/Seigneur774/Python-crypto-Bot)
 - [TrendRider](https://trendrider.net) - Multi-timeframe algo trading bot for Bybit with 67.9% win rate, dynamic position sizing, 15+ altcoins. #python, #freqtrade, #bybit
 - [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot + TradingView webhook executor. 70.9% accuracy, 6 exchanges, pump scanner, open source MIT.
+- [Vesper by SypherScore](https://sypherscore.com/vesper) - Non-custodial market-making and delta-neutral bots for perpetual DEXs (QFEX, PopDEX, Imperial, Lighter, RISEx, Ondo, Hyperliquid HIP-3, TxFlow, Arcus), $0/mo subscription.
 
 
 ## Signals
@@ -57,6 +58,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 - [Sharpe](https://www.sharpe.ai) - Crypto market intelligence for derivatives positioning, arbitrage opportunities, narratives, and news.
 - [SnowSignals TrendVane](https://snowsignals.io) - Multi-timeframe market-phase (regime) API: 12 phase states per timeframe, both closed-bar and intra-bar, plus a BTC-derived resolution model (transition probabilities, trend-continuation, MFE/MAE, with sample counts). Phase labels, not trade signals. Free metadata and resolution tools; only live phase reads are metered.
+- [SypherScore](https://sypherscore.com) - Live cross-venue perpetual funding rate arbitrage screener and historical backtester.
 
 ## API
 
@@ -76,6 +78,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [bitcoin-chart-cli](https://github.com/madnight/bitcoin-chart-cli) by [madnight](https://github.com/madnight) – a command-line console util that draws Bitcoin, Ether, Litecoin and many altcoin charts right in the terminal!
 - [Cryptocurrency Dashboard](https://dashboard.nbshare.io/apps/reddit/top-crypto-subreddits/) - A live dashboard of top cryptocurrencies discussed on Reddit.
 - [node-red-contrib-ccxt](https://github.com/masalinas/node-red-contrib-ccxt) - Node-red integration.
+- [perp-dex-cpm-calculator](https://github.com/sdsaw3/perp-dex-cpm-calculator) - Zero-dependency Python CLI to calculate real Cost per $1M Volume (CPM) and TCO for perpetual DEX market making.
 
 ## Contributing
 
