@@ -67,6 +67,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [ccxt-server](https://github.com/mpakus/ccxt-server) - #javascript
 - [ChartScout](https://chartscout.io) - Free crypto chart pattern scanner with automated detection for 20+ patterns, real-time alerts, and multi-exchange support.
 - [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner) - Real-time pump detection, 500+ pairs.
+- [Holosol SuperRPC](https://holosol.xyz) - Zero-signup 14-chain Solana and EVM JSON-RPC, WSS, and Yellowstone gRPC API with 100x+ batch limits, x402 v2 pay-per-call, and Zero-SDK /x402/claim session URLs.
 
 ## AI
 
