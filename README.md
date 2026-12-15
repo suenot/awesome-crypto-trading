@@ -8,7 +8,8 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 - [Awesome crypto trading](#awesome-crypto-trading)
   - [Libraries](#libraries)
-  - [Trading bots](#trading-bots)
+  - [Trading bot](#trading-bot)
+  - [Signals](#signals)
   - [Trading toolkits](#trading-toolkits)
   - [Trading terminals](#trading-terminals)
   - [Analytics platforms](#analytics-platforms)
@@ -22,7 +23,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [quantopian](https://www.quantopian.com/home) - #python
 - [ccxt](https://github.com/ccxt/ccxt) - #javascript, #python, #php
 - [zipline](https://github.com/quantopian/zipline) - #python
-- [lumibot](https://github.com/Lumiwealth/lumibot) - #python, backtesting and live trading with ccxt exchanges, same strategy code in both.
+- [LumiBot](https://github.com/Lumiwealth/lumibot) - #python, backtesting and live trading with the same strategy code; crypto exchanges through ccxt, plus stock, options and futures brokers.
 
 ## Trading bot
 - [zenbot](https://github.com/DeviaVir/zenbot)
@@ -34,7 +35,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [Python-crypto-Bot](https://github.com/Seigneur774/Python-crypto-Bot)
 - [TrendRider](https://trendrider.net) - Multi-timeframe algo trading bot for Bybit with 67.9% win rate, dynamic position sizing, 15+ altcoins. #python, #freqtrade, #bybit
 - [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot + TradingView webhook executor. 70.9% accuracy, 6 exchanges, pump scanner, open source MIT.
-- [TV-Hub](https://www.tv-hub.org/) - Executes TradingView alerts and Telegram signals as orders on 7 crypto exchanges, plus DCA and grid bots. Free on demo accounts. #tradingview, #webhook
+- [TV-Hub](https://www.tv-hub.org/) - Hosted service that turns TradingView alerts and Telegram signals into orders on Binance, Bybit, OKX and other exchanges, with DCA and grid bots. Free on demo and testnet accounts. #tradingview, #webhook
 
 
 ## Signals
@@ -58,8 +59,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 ## Analytics platforms
 
 - [Chartyon](https://chartyon.com/?src=gh_suenot) - Browser crypto charting workspace with multi-chart layouts, indicators, drawing tools and price alerts.
-- [INDICIA DESK](https://indiciadesk.com/en/) - Measured (not estimated) BTC/ETH whale liquidation map from real Hyperliquid positions, plus an options-based fear & greed index. Free.
-- [RektCalc](https://rektcalc.com) - Free web app for crypto liquidation price, position sizing, PnL and funding-rate calculations across major exchanges, with documented formulas on the site's Learn hub.
+- [INDICIA DESK](https://indiciadesk.com/en/) - BTC and ETH liquidation map built from real positions of the top 200 Hyperliquid wallets, plus a fear and greed index computed from options data.
 - [Sharpe](https://www.sharpe.ai) - Crypto market intelligence for derivatives positioning, arbitrage opportunities, narratives, and news.
 - [SnowSignals TrendVane](https://snowsignals.io) - Multi-timeframe market-phase (regime) API: 12 phase states per timeframe, both closed-bar and intra-bar, plus a BTC-derived resolution model (transition probabilities, trend-continuation, MFE/MAE, with sample counts). Phase labels, not trade signals. Free metadata and resolution tools; only live phase reads are metered.
 
@@ -69,9 +69,9 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [ccxt-rest](https://github.com/franz-see/ccxt-rest) - Unified REST API on #javascript
 - [ccxt-microservice](https://github.com/xeno14/ccxt-microservice) - Unified REST API on #python
 - [ccxt-server](https://github.com/mpakus/ccxt-server) - #javascript
+- [Hydromancer](https://hydromancer.xyz/orderbook-streaming) - Hyperliquid market data API: L2 and L4 order book WebSocket streams, trades, liquidations and historical archives in Parquet.
 - [ChartScout](https://chartscout.io) - Free crypto chart pattern scanner with automated detection for 20+ patterns, real-time alerts, and multi-exchange support.
 - [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner) - Real-time pump detection, 500+ pairs.
-- [Hydromancer Orderbook Streaming](https://hydromancer.xyz/orderbook-streaming) - Low-latency Hyperliquid WebSocket API with full L2 and L4 order book feeds, trades, liquidations, and historical S3 Parquet archives.
 
 ## AI
 
@@ -79,11 +79,12 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 ## Utils
 
-- [binance-liquidation-alert](https://github.com/axeautomate1-ui/binance-liquidation-alert) - Python script that watches the Binance futures mark price and sends a Telegram message at 10%, 5% and 2% from your liquidation price; no API key needed (optional key to watch all positions; the script only reads, never trades).
+- [binance-liquidation-alert](https://github.com/axeautomate1-ui/binance-liquidation-alert) - #python script that watches the Binance futures mark price and sends a Telegram alert at 10%, 5% and 2% from your liquidation price. Read-only, works without an API key.
 - [bitcoin-chart-cli](https://github.com/madnight/bitcoin-chart-cli) by [madnight](https://github.com/madnight) – a command-line console util that draws Bitcoin, Ether, Litecoin and many altcoin charts right in the terminal!
 - [Cryptocurrency Dashboard](https://dashboard.nbshare.io/apps/reddit/top-crypto-subreddits/) - A live dashboard of top cryptocurrencies discussed on Reddit.
 - [node-red-contrib-ccxt](https://github.com/masalinas/node-red-contrib-ccxt) - Node-red integration.
+- [RektCalc](https://rektcalc.com) - Free browser calculators for liquidation price, position size, PnL, DCA and funding rates. No sign-up.
 
 ## Contributing
 
-Please see [CONTRIBUTING](https://github.com/suenot/awesome-ccxt/blob/master/CONTRIBUTING.md) for details.
+Please see [CONTRIBUTING](https://github.com/suenot/awesome-crypto-trading/blob/master/CONTRIBUTING.md) for details.
