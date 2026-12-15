@@ -1,6 +1,6 @@
 # Awesome crypto trading
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[[https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg]](https://github.com/sindresorhus/awesome)
 
 Suggestions and contributions are always welcome! Make sure to read the [contribution guidelines](https://github.com/suenot/awesome-crypto-trading/blob/master/CONTRIBUTING.md) for more information before submitting a pull request.
 
@@ -67,6 +67,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [ccxt-server](https://github.com/mpakus/ccxt-server) - #javascript
 - [ChartScout](https://chartscout.io) - Free crypto chart pattern scanner with automated detection for 20+ patterns, real-time alerts, and multi-exchange support.
 - [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner) - Real-time pump detection, 500+ pairs.
+- [I4BC.QUANT](https://quant.i4bc.com) - Read-only cross-venue perpetual funding-rate & $10k/$50k L2 depth API (Hyperliquid, dYdX v4, MEXC, Jupiter) with an open-source #python starter ([funding-arb-starter](https://github.com/proiek-labs/funding-arb-starter)).
 
 ## AI
 
