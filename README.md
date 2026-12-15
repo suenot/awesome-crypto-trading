@@ -1,6 +1,6 @@
 # Awesome crypto trading
 
-[[https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg]](https://github.com/sindresorhus/awesome)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 Suggestions and contributions are always welcome! Make sure to read the [contribution guidelines](https://github.com/suenot/awesome-crypto-trading/blob/master/CONTRIBUTING.md) for more information before submitting a pull request.
 
