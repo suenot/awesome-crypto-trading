@@ -82,6 +82,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [binance-liquidation-alert](https://github.com/axeautomate1-ui/binance-liquidation-alert) - #python script that watches the Binance futures mark price and sends a Telegram alert at 10%, 5% and 2% from your liquidation price. Read-only, works without an API key.
 - [bitcoin-chart-cli](https://github.com/madnight/bitcoin-chart-cli) by [madnight](https://github.com/madnight) – a command-line console util that draws Bitcoin, Ether, Litecoin and many altcoin charts right in the terminal!
 - [Cryptocurrency Dashboard](https://dashboard.nbshare.io/apps/reddit/top-crypto-subreddits/) - A live dashboard of top cryptocurrencies discussed on Reddit.
+- [Exchange API latency by city](https://nocthost.com/exchange-latency) - Compares public REST round-trip times by exchange and city, with a downloadable CSV.
 - [node-red-contrib-ccxt](https://github.com/masalinas/node-red-contrib-ccxt) - Node-red integration.
 - [RektCalc](https://rektcalc.com) - Free browser calculators for liquidation price, position size, PnL, DCA and funding rates. No sign-up.
 
