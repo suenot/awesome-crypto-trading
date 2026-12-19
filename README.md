@@ -24,6 +24,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [ccxt](https://github.com/ccxt/ccxt) - #javascript, #python, #php
 - [zipline](https://github.com/quantopian/zipline) - #python
 - [LumiBot](https://github.com/Lumiwealth/lumibot) - #python, backtesting and live trading with the same strategy code; crypto exchanges through ccxt, plus stock, options and futures brokers.
+- [Siebly](https://siebly.io) - #typescript, #javascript SDKs for crypto exchange REST and WebSocket APIs (Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken, and HTX).
 
 ## Trading bot
 - [zenbot](https://github.com/DeviaVir/zenbot)
