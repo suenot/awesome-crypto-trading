@@ -37,6 +37,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [TrendRider](https://trendrider.net) - Multi-timeframe algo trading bot for Bybit with 67.9% win rate, dynamic position sizing, 15+ altcoins. #python, #freqtrade, #bybit
 - [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot + TradingView webhook executor. 70.9% accuracy, 6 exchanges, pump scanner, open source MIT.
 - [TV-Hub](https://www.tv-hub.org/) - Hosted service that turns TradingView alerts and Telegram signals into orders on Binance, Bybit, OKX and other exchanges, with DCA and grid bots. Free on demo and testnet accounts. #tradingview, #webhook
+- [Nyria](https://nyria.io) - Hosted service that turns TradingView, Discord, Telegram, MCP or webhook alerts into orders on your own Binance, Coinbase, Kraken, Hyperliquid or other exchange account. Free paper account to test first. #tradingview, #webhook
 
 
 ## Signals
