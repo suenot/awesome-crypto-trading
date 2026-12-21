@@ -57,6 +57,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [Profitmaker](https://github.com/suenot/profitmaker) - Customized, extendable trading platform based on js, vue, react, express (rest api), mongo. Can: plot OHLCV, buy/sell, show balances, history balances, orders, trades, my orders, my trades.
 - [ccxt-trading-cp](https://github.com/michnovka/ccxt-trading-cp) - Trading terminal in console: plot OHLCV, find arbitrage signals, buy/sell, show balances.
 - [Auto-Trade-Crypto-Bot](https://github.com/dev4Fun/Auto-Trade-Crypto-Bot) - Crypto trading #bot in #python with #telegram.
+- [CryptoTrading-Desktop](https://github.com/KandyYe/CryptoTrading-Desktop) - #python, free GPLv3 PySide6 desktop app with K-line charts, order placement on OKX, Binance, Bybit and Bitget, grid/DCA and Hyperliquid copy-trading bots, and a trade journal; local-first, API keys encrypted on your machine.
 
 ## Analytics platforms
 
