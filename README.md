@@ -62,6 +62,8 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 - [Chartyon](https://chartyon.com/?src=gh_suenot) - Browser crypto charting workspace with multi-chart layouts, indicators, drawing tools and price alerts.
 - [INDICIA DESK](https://indiciadesk.com/en/) - BTC and ETH liquidation map built from real positions of the top 200 Hyperliquid wallets, plus a fear and greed index computed from options data.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com) - Free live crypto news wire that ranks stories by market impact, with a daily AI digest, Bitcoin Signals (beta), and a free MCP server for agents.
+
 - [Sharpe](https://www.sharpe.ai) - Crypto market intelligence for derivatives positioning, arbitrage opportunities, narratives, and news.
 - [SnowSignals TrendVane](https://snowsignals.io) - Multi-timeframe market-phase (regime) API: 12 phase states per timeframe, both closed-bar and intra-bar, plus a BTC-derived resolution model (transition probabilities, trend-continuation, MFE/MAE, with sample counts). Phase labels, not trade signals. Free metadata and resolution tools; only live phase reads are metered.
 
