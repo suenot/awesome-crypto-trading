@@ -61,8 +61,8 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 ## Analytics platforms
 
 - [Chartyon](https://chartyon.com/?src=gh_suenot) - Browser crypto charting workspace with multi-chart layouts, indicators, drawing tools and price alerts.
-- [INDICIA DESK](https://indiciadesk.com/en/) - BTC and ETH liquidation map built from real positions of the top 200 Hyperliquid wallets, plus a fear and greed index computed from options data.
 - [HyperTape](https://hypertape.tgharbor.fyi/) - Hyperliquid smart-money whale radar, copyability-filtered wallet scanner, funding/OI CLI, Telegram bot (`@HyperTapeHLBot`), and read-only MCP server (`https://github.com/ivanEremeev00/hypertape`).
+- [INDICIA DESK](https://indiciadesk.com/en/) - BTC and ETH liquidation map built from real positions of the top 200 Hyperliquid wallets, plus a fear and greed index computed from options data.
 - [Sharpe](https://www.sharpe.ai) - Crypto market intelligence for derivatives positioning, arbitrage opportunities, narratives, and news.
 - [SnowSignals TrendVane](https://snowsignals.io) - Multi-timeframe market-phase (regime) API: 12 phase states per timeframe, both closed-bar and intra-bar, plus a BTC-derived resolution model (transition probabilities, trend-continuation, MFE/MAE, with sample counts). Phase labels, not trade signals. Free metadata and resolution tools; only live phase reads are metered.
 
