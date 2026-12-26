@@ -16,6 +16,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
   - [API](#api)
   - [AI](#ai)
   - [Utils](#utils)
+  - [Related lists](#related-lists)
 - [Contributing](#contributing)
 
 ## Libraries
@@ -84,6 +85,12 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [bitcoin-chart-cli](https://github.com/madnight/bitcoin-chart-cli) by [madnight](https://github.com/madnight) – a command-line console util that draws Bitcoin, Ether, Litecoin and many altcoin charts right in the terminal!
 - [node-red-contrib-ccxt](https://github.com/masalinas/node-red-contrib-ccxt) - Node-red integration.
 - [RektCalc](https://rektcalc.com) - Free browser calculators for liquidation price, position size, PnL, DCA and funding rates. No sign-up.
+
+## Related lists
+
+- [Awesome Trading Bots](https://github.com/suenot/awesome-trading-bots) - Trading bots for crypto, stocks, options and prediction markets.
+- [Awesome Copy Trading](https://github.com/suenot/awesome-copy-trading) - Copy trading platforms, trade copiers and trader analytics.
+- [Awesome Trading Terminal](https://github.com/suenot/awesome-trading-terminal) - Trading terminals for crypto, stocks and futures.
 
 ## Contributing
 
