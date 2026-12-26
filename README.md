@@ -38,6 +38,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot + TradingView webhook executor. 70.9% accuracy, 6 exchanges, pump scanner, open source MIT.
 - [TV-Hub](https://www.tv-hub.org/) - Hosted service that turns TradingView alerts and Telegram signals into orders on Binance, Bybit, OKX and other exchanges, with DCA and grid bots. Free on demo and testnet accounts. #tradingview, #webhook
 - [Nyria](https://nyria.io) - Hosted service that turns TradingView, Discord, Telegram, MCP or webhook alerts into orders on your own Binance, Coinbase, Kraken, Hyperliquid or other exchange account. Free paper account to test first. #tradingview, #webhook
+- [Tridrift](https://tridrift.com/?utm_source=github&utm_medium=awesome&utm_campaign=launch) - Hosted cloud bot that trades crypto perpetual futures on three built-in engines 24/7, with a free paper demo (no API key) and non-custodial exchange API access with withdrawals disabled. #futures
 
 
 ## Signals
