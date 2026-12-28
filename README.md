@@ -76,6 +76,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [Hydromancer](https://hydromancer.xyz/orderbook-streaming) - Hyperliquid market data API: L2 and L4 order book WebSocket streams, trades, liquidations and historical archives in Parquet.
 - [ChartScout](https://chartscout.io) - Free crypto chart pattern scanner with automated detection for 20+ patterns, real-time alerts, and multi-exchange support.
 - [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner) - Real-time pump detection, 500+ pairs.
+- [R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors) - Zero-signup Streamable HTTP MCP server, x402 REST API, and Python CLI with 20 read-only tools for crypto token/wallet safety, DeFi yields, gas fees, stablecoin pegs, Kimchi Premium, and prediction markets.
 
 ## AI
 
