@@ -28,6 +28,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 ## Trading bot
 - [freqtrade](https://github.com/freqtrade/freqtrade) - #python, #telegram
+- [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source framework for building automated market-making and trading bots. #python
 - [Darkbot](https://darkbot.io/) - Cloud crypto trading bots with grid, DCA, a visual strategy designer, backtesting, and paper trading.
 - [ZenBot](https://github.com/DeviaVir/zenbot) - A command-line cryptocurrency trading bot using Node.js and MongoDB.
 - [Titan](https://github.com/exdx/Titan) - Based on python, flask, postgres.
