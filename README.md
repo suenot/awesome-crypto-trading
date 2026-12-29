@@ -64,6 +64,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [DepthPrime](https://depthprime.trade/) - Browser crypto order book liquidity heatmap with liquidation clusters, funding, open interest and Deribit options gamma.
 - [INDICIA DESK](https://indiciadesk.com/en/) - BTC and ETH liquidation map built from real positions of the top 200 Hyperliquid wallets, plus a fear and greed index computed from options data.
 - [Moon Catcher Wire](https://www.mooncatcherwire.com) - Free crypto news board that scores stories by sentiment and likely market impact, with a daily digest and a read-only MCP server that needs no API key.
+- [Movo Market](https://movo.market/terminal/btc-usd) - Free browser-based Hyperliquid L2 whale wall tracker, Binance taker CVD, cross-venue perp basis, live funding rate leaderboard, and open-source [CLI](https://github.com/movomarket/hyperliquid-l2-whale-monitor) (no login).
 - [Sharpe](https://www.sharpe.ai) - Crypto market intelligence for derivatives positioning, arbitrage opportunities, narratives, and news.
 - [SnowSignals TrendVane](https://snowsignals.io) - Multi-timeframe market-phase (regime) API: 12 phase states per timeframe, both closed-bar and intra-bar, plus a BTC-derived resolution model (transition probabilities, trend-continuation, MFE/MAE, with sample counts). Phase labels, not trade signals. Free metadata and resolution tools; only live phase reads are metered.
 
