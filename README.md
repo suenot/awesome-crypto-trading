@@ -81,6 +81,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 ## AI
 
+- [Mira](https://mirafinance.xyz) - Copies selected Hyperliquid traders as a portfolio of strategies run from your own account. #hyperliquid
 - [Taurus](https://github.com/OptimalPandemic/taurus) - A cryptocurrency trading platform using deep reinforcement learning.
 
 ## Utils
