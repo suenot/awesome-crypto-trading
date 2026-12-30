@@ -81,7 +81,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 
 ## AI
 
-- [Mira](https://mirafinance.xyz) - AI-first on-chain intelligence platform for Hyperliquid. It analyzes wallet histories to find traders with repeatable edge and turns them into strategies you combine into a portfolio and run from your own account, with risk controls. #hyperliquid
+- [Mira](https://mirafinance.xyz) - Copies selected Hyperliquid traders as a portfolio of strategies run from your own account. #hyperliquid
 - [Taurus](https://github.com/OptimalPandemic/taurus) - A cryptocurrency trading platform using deep reinforcement learning.
 
 ## Utils
