@@ -77,6 +77,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [Hydromancer](https://hydromancer.xyz/orderbook-streaming) - Hyperliquid market data API: L2 and L4 order book WebSocket streams, trades, liquidations and historical archives in Parquet.
 - [ChartScout](https://chartscout.io) - Free crypto chart pattern scanner with automated detection for 20+ patterns, real-time alerts, and multi-exchange support.
 - [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner) - Real-time pump detection, 500+ pairs.
+- [DexPaprika API](https://docs.dexpaprika.com/introduction) - REST API for DEX pools, token prices and OHLCV candles on 30+ chains, with price streams over SSE.
 
 ## AI
 
