@@ -78,6 +78,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [ChartScout](https://chartscout.io) - Free crypto chart pattern scanner with automated detection for 20+ patterns, real-time alerts, and multi-exchange support.
 - [Crypto Pump Scanner](https://github.com/stefanoviana/crypto-pump-scanner) - Real-time pump detection, 500+ pairs.
 - [DexPaprika API](https://docs.dexpaprika.com/introduction) - REST API for DEX pools, token prices and OHLCV candles on 30+ chains, with price streams over SSE.
+- [Sardaukar Data](https://sardaukar.ai) - Historical tick, trade, and L2 order book Parquet archives for Hyperliquid (HIP-4, HIP-3, perps, spot), Polymarket, Kalshi, and PopDEX, with an open-source MIT Python replayer ([preddata-sdk](https://github.com/sardaukardsb/preddata-sdk)). Keyless 1st-of-month samples; full history requires a paid key. #hyperliquid, #parquet, #python
 
 ## AI
 
