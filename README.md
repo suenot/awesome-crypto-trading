@@ -65,7 +65,6 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [INDICIA DESK](https://indiciadesk.com/en/) - BTC and ETH liquidation map built from real positions of the top 200 Hyperliquid wallets, plus a fear and greed index computed from options data.
 - [Moon Catcher Wire](https://www.mooncatcherwire.com) - Free crypto news board that scores stories by sentiment and likely market impact, with a daily digest and a read-only MCP server that needs no API key.
 - [Movo Market](https://movo.market/terminal/btc-usd) - Free browser-based Hyperliquid L2 whale wall tracker, Binance taker CVD, cross-venue perp basis, live funding rate leaderboard, and open-source [CLI](https://github.com/movomarket/hyperliquid-l2-whale-monitor) (no login).
-- [PerpLog Hyperliquid Calculator](https://perplog.app/tools/hyperliquid-pnl-calculator) - Free calculator for Hyperliquid perpetual trading fees, net PnL and break-even prices.
 - [Sharpe](https://www.sharpe.ai) - Crypto market intelligence for derivatives positioning, arbitrage opportunities, narratives, and news.
 - [SnowSignals TrendVane](https://snowsignals.io) - Multi-timeframe market-phase (regime) API: 12 phase states per timeframe, both closed-bar and intra-bar, plus a BTC-derived resolution model (transition probabilities, trend-continuation, MFE/MAE, with sample counts). Phase labels, not trade signals. Free metadata and resolution tools; only live phase reads are metered.
 
@@ -91,6 +90,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-crypto-tradin
 - [binance-liquidation-alert](https://github.com/axeautomate1-ui/binance-liquidation-alert) - #python script that watches the Binance futures mark price and sends a Telegram alert at 10%, 5% and 2% from your liquidation price. Read-only, works without an API key.
 - [bitcoin-chart-cli](https://github.com/madnight/bitcoin-chart-cli) by [madnight](https://github.com/madnight) – a command-line console util that draws Bitcoin, Ether, Litecoin and many altcoin charts right in the terminal!
 - [node-red-contrib-ccxt](https://github.com/masalinas/node-red-contrib-ccxt) - Node-red integration.
+- [PerpLog Hyperliquid Calculator](https://perplog.app/tools/hyperliquid-pnl-calculator) - Free calculator for Hyperliquid perpetual trading fees, net PnL and break-even prices.
 - [RektCalc](https://rektcalc.com) - Free browser calculators for liquidation price, position size, PnL, DCA and funding rates. No sign-up.
 
 ## Related lists
